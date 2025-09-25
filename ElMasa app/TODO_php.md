@@ -1,0 +1,33 @@
+- [x] Confirm PHP and MySQL setup
+- [x] Create MySQL database schema
+- [x] Create PHP app directory structure
+- [x] Copy static files
+- [x] Copy templates
+- [x] Create config.php for DB connection
+- [x] Create functions.php for auth and helpers
+- [x] Create header.php and footer.php
+- [x] Create index.php (dashboard)
+- [x] Create login.php
+- [x] Create logout.php
+- [x] Create orders.php with add form and list
+- [ ] Create edit_order.php
+- [ ] Create delete_order.php
+- [ ] Create production.php
+- [ ] Create add_production.php
+- [ ] Create edit_production.php
+- [ ] Create delete_production.php
+- [ ] Create inventory.php
+- [ ] Create add_inventory.php
+- [ ] Create edit_inventory.php
+- [ ] Create delete_inventory.php
+- [ ] Create admin.php
+- [ ] Create add_user.php
+- [ ] Create edit_user.php
+- [ ] Create delete_user.php
+- [ ] Create search.php
+- [ ] Create api/check_inventory_balance.php
+- [ ] Convert all templates to PHP embedded HTML
+- [ ] Migrate data from SQLite to MySQL
+- [ ] Test the PHP app
+- [ ] Handle file uploads in PHP
+- [ ] Update JS if needed

@@ -1,0 +1,3 @@
+- [x] Update add_production route in app.py to handle packing field
+- [x] Update edit_production route in app.py to handle packing field
+- [x] Test the changes by running the app
